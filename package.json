@@ -1,0 +1,1 @@
+{ "name": "bmx-infinite-ridge", "version": "1.0.0", "description": "Videojuego de BMX en mundo abierto procedural infinito con 4 biomas y multijugador por salas", "main": "servidores.js", "scripts": { "start": "node servidores.js" }, "dependencies": { "express": "^4.19.2", "ws": "^8.17.1" } }
